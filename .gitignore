@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+# TypeScript incremental/build output
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Local environment and logs
+.env
+.env.*
+*.log
+
+# OS/editor noise
+.DS_Store
